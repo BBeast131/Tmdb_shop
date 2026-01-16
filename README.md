@@ -153,6 +153,7 @@ Potential improvements for a production application:
 
 ## Screenshots
 
-![Start Page](./public/start.png)
-
-![Detail Page](./public/detail.png)
+<div style="display: flex; gap: 20px;">
+  <img src="./public/start.png" alt="Start Page" width="300" />
+  <img src="./public/detail.png" alt="Detail Page" width="300" />
+</div>
