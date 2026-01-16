@@ -150,3 +150,9 @@ Potential improvements for a production application:
 - Responsive design for tablet and desktop
 - Accessibility improvements (ARIA labels, keyboard navigation)
 - Performance optimizations (memoization, code splitting)
+
+## Screenshots
+
+![Start Page](./public/start.png)
+
+![Detail Page](./public/detail.png)
