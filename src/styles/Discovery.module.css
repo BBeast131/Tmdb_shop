@@ -1,0 +1,44 @@
+.container {
+  min-height: 100vh;
+  background-color: var(--color-background);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  background-color: var(--color-background-dark);
+  color: var(--color-text-light);
+}
+
+.title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: white;
+}
+
+.menuButton {
+  background: none;
+  border: none;
+  color: var(--color-text-light);
+  cursor: pointer;
+  padding: 0.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menuIcon {
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.content {
+  padding: 0;
+}
+
+.error {
+  padding: 1rem;
+  color: var(--color-error);
+}
